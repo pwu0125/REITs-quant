@@ -25,6 +25,13 @@ output_dir = '/Users/pyemini/REITs/REITs-quant/data/回测结果'
 # 分析结果输出路径
 analysis_dir = '/Users/pyemini/REITs/REITs-quant/data/分析结果'
 
+# REITs基本信息数据库路径
+reits_info_db = '/Users/pyemini/REITs/REITs-quant/data/reits_info.db'
+
+# Choice数据源（用于构建数据库）
+reits_basic_excel = '/Users/pyemini/REITs/REITs_data/基本信息/REITs基本信息.xlsx'
+reits_fee_excel = '/Users/pyemini/REITs/REITs_data/基本信息/REITs基金费率.xlsx'
+
 # ============================================================
 # 基准指数配置（用于资金曲线对比）
 # 格式: {显示名称: ('代码', 简称)}

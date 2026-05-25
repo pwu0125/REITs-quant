@@ -17,3 +17,6 @@ data/回测结果/*.csv
 data/回测结果/*.html
 data/分析结果/*.csv
 data/分析结果/*.png
+
+# SQLite database (large binary, rebuilt from Excel)
+data/reits_info.db
